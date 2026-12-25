@@ -1,3 +1,5 @@
+<p align="left"><img src="assets/icon.png" width="96" alt="siteforge icon"></p>
+
 # Lattice — Visual Site Builder
 
 Visual site builder for rebuilding existing websites from URLs or uploaded files, editing visually, exporting clean framework code, and deploying to popular hosting platforms. This repository (`siteforge`) contains the React/TypeScript app plus its Express server (`server.ts`).
@@ -25,3 +27,5 @@ Copy `.env.example` to `.env` and fill in the keys you use — it lists `GEMINI_
 npm run build
 npm run lint  # tsc --noEmit
 ```
+
+**Mirrors:** [GitHub](https://github.com/testednation/siteforge) · [GitLab](https://gitlab.com/ibay770/siteforge) · [GitFlic](https://gitflic.ru/project/ibay770/siteforge)
